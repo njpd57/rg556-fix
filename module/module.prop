@@ -1,0 +1,6 @@
+id=rg556_rotation_fix
+name=RG556 rotation fix (GammaOS Next 1.2)
+version=1.0
+versionCode=1
+author=local
+description=Corrige el desfase de 90 grados del sensor Device Orientation en libsensorservice.
